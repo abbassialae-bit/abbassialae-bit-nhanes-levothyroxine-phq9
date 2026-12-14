@@ -1,0 +1,17 @@
+population,group,n,weighted %
+12+ y,with TSH,10600,100.0
+12+ y,on levothyroxine,568,6.0
+12+ y,"LT4, TSH low [0.34-5.6]",77,13.1
+12+ y,"LT4, TSH normal [0.34-5.6]",427,77.0
+12+ y,"LT4, TSH high [0.34-5.6]",64,9.9
+12+ y,"LT4, TSH low [0.45-4.5]",90,16.6
+12+ y,"LT4, TSH normal [0.45-4.5]",385,68.6
+12+ y,"LT4, TSH high [0.45-4.5]",93,14.8
+adults 20+,with TSH,8779,100.0
+adults 20+,on levothyroxine,559,6.7
+adults 20+,"LT4, TSH low [0.34-5.6]",75,13.2
+adults 20+,"LT4, TSH normal [0.34-5.6]",422,77.2
+adults 20+,"LT4, TSH high [0.34-5.6]",62,9.7
+adults 20+,"LT4, TSH low [0.45-4.5]",88,16.7
+adults 20+,"LT4, TSH normal [0.45-4.5]",380,68.6
+adults 20+,"LT4, TSH high [0.45-4.5]",91,14.7

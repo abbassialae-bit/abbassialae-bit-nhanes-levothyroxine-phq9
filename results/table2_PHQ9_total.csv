@@ -1,0 +1,7 @@
+analysis,group,n,mean PHQ-9 (weighted),% PHQ-9>=10 (weighted),OR,CI95 low,CI95 high,p
+main,"LT4, normal TSH",385.0,3.25,8.321,,,,
+main,controls,7169.0,3.033,7.662,,,,
+main,"adjusted OR, PHQ-9 >= 10",,,,0.996,0.606,1.637,0.989
+sensitivity: controls without self-reported thyroid problem,"LT4, normal TSH",385.0,3.25,8.321,,,,
+sensitivity: controls without self-reported thyroid problem,controls,6943.0,2.973,7.262,,,,
+sensitivity: controls without self-reported thyroid problem,"adjusted OR, PHQ-9 >= 10",,,,1.091,0.674,1.765,0.724

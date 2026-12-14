@@ -1,0 +1,19 @@
+item,threshold,n LT4,% LT4,% controls,OR,CI95 low,CI95 high,p,p FDR
+1 Anhedonia,>= several days,386,21.279,23.016,0.928,0.611,1.41,0.726,0.93
+1 Anhedonia,>= more than half the days,386,7.322,6.357,1.083,0.611,1.919,0.786,0.93
+2 Depressed mood,>= several days,386,26.45,23.335,1.179,0.845,1.645,0.333,0.93
+2 Depressed mood,>= more than half the days,386,8.122,6.329,1.157,0.662,2.024,0.608,0.93
+3 Sleep,>= several days,386,39.823,41.551,0.971,0.668,1.412,0.878,0.93
+3 Sleep,>= more than half the days,386,17.937,15.175,1.093,0.698,1.711,0.697,0.93
+4 Fatigue / low energy,>= several days,386,52.601,49.135,1.19,0.849,1.669,0.314,0.93
+4 Fatigue / low energy,>= more than half the days,386,18.172,15.136,1.031,0.721,1.474,0.866,0.93
+5 Appetite,>= several days,386,24.626,23.207,1.188,0.838,1.683,0.333,0.93
+5 Appetite,>= more than half the days,386,11.122,8.039,1.486,0.942,2.344,0.089,0.532
+6 Self-worth,>= several days,385,16.262,17.779,1.002,0.659,1.524,0.991,0.991
+6 Self-worth,>= more than half the days,385,5.34,4.821,1.132,0.621,2.062,0.686,0.93
+7 Concentration,>= several days,386,16.631,16.89,1.177,0.782,1.771,0.435,0.93
+7 Concentration,>= more than half the days,386,5.799,5.085,1.172,0.61,2.253,0.634,0.93
+8 Psychomotor,>= several days,386,8.193,9.797,0.878,0.527,1.464,0.619,0.93
+8 Psychomotor,>= more than half the days,386,2.59,3.093,0.889,0.366,2.16,0.795,0.93
+9 Thoughts of death,>= several days,385,1.459,3.184,0.446,0.236,0.841,0.013,0.228
+9 Thoughts of death,>= more than half the days,385,0.285,0.971,0.256,0.074,0.885,0.031,0.282
